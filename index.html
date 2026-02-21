@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Matrix Spaces - RREF Tool</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(','\\)'], ['$','$']] }, options: { skipHtmlTags: ['script','noscript','style','textarea','pre'] } };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Matrix Spaces — Row, Column, Null, Left Null (RREF)</h1>
+    <div class="top">
+      <div class="controls">
+        <label>Rows <input id="rows" type="number" min="1" value="3"></label>
+        <label>Cols <input id="cols" type="number" min="1" value="4"></label>
+        <button id="build">Generate Matrix</button>
+        <button id="example" class="ghost">Load Example</button>
+        <button id="clear" class="ghost">Clear</button>
+      </div>
+      <div style="margin-left:auto;color:var(--muted)">Enter values then click <strong>Compute Spaces</strong></div>
+    </div>
+
+    <div class="grid">
+      <div class="panel">
+        <h3>Matrix Input</h3>
+        <div class="matrix-wrap" id="matrixWrap"></div>
+        <div class="footer">
+          <button id="compute">Compute Spaces</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Results</h3>
+        <div class="outputs">
+          <div id="rrefOutput" class="output"></div>
+          <div id="rowSpace" class="output"></div>
+          <div id="colSpace" class="output"></div>
+          <div id="nullSpace" class="output"></div>
+          <div id="leftNull" class="output"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RREF steps removed -->
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
